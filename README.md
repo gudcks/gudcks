@@ -31,10 +31,11 @@ Building reliable backend services and practical tools, from AI evaluation pipel
 
 ## Open Source Contributions
 
-**8 merged upstream PRs across 7 open-source projects**, verified on October 2, 2026. Merge dates below use Korea Standard Time (UTC+9).
+**9 merged upstream PRs across 8 open-source projects**, verified on October 14, 2026. Merge dates below use Korea Standard Time (UTC+9).
 
 | Project | Contribution | Merged (KST) | Upstream PR |
 | --- | --- | --- | --- |
+| [LiveKit Agents](https://github.com/livekit/agents) | Prevented VAD streams from terminating after speech-buffer shrinkage by clamping the write cursor in the built-in VAD and Silero plugin, with regression coverage for buffer resizing. | 2026-10-12 | [#7566](https://github.com/livekit/agents/pull/7566) |
 | [JSqlParser](https://github.com/JSQLParser/JSqlParser) | Preserved individually quoted parts of qualified column names, including quoted dots and escaped delimiters, while retaining BigQuery namespace behavior. | 2026-10-01 | [#2735](https://github.com/JSQLParser/JSqlParser/pull/2735) |
 | [bot-signal](https://github.com/okasi/bot-signal) | Corrected closed pointer paths being classified as linear movement without changing scoring weights or thresholds. | 2026-10-01 | [#10](https://github.com/okasi/bot-signal/pull/10) |
 | [VHS](https://github.com/charmbracelet/vhs) | Fixed missing GIF output after recording and propagated encoder errors to callers. Released in [v0.12.1](https://github.com/charmbracelet/vhs/releases/tag/v0.12.1). | 2026-09-24 | [#788](https://github.com/charmbracelet/vhs/pull/788) |
