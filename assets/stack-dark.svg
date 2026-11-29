@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="292" viewBox="0 0 900 292" role="img" aria-labelledby="stack-title-dark">
+  <title id="stack-title-dark">Tech Stack across Backend &amp; APIs, AI Runtime, Data &amp; Messaging, Cloud &amp; Delivery, and Systems &amp; OSS</title>
+  <rect x="1" y="1" width="898" height="290" rx="14" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <circle cx="30" cy="34.0" r="4" fill="#6ecfff"/>
+  <text x="44" y="38.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#e6edf3">Backend &amp; APIs</text>
+  <rect x="196" y="20.0" width="77" height="28" rx="7" fill="#1c2128" stroke="#30363d" stroke-width="1"/>
+  <circle cx="208" cy="34.0" r="2.2" fill="#6ecfff"/>
+  <text x="217" y="38.0" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#e6edf3">Java 21</text>
+  <rect x="281" y="20.0" width="101" height="28" rx="7" fill="#1c2128" stroke="#30363d" stroke-width="1"/>
+  <circle cx="293" cy="34.0" r="2.2" fill="#6ecfff"/>
+  <text x="302" y="38.0" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#e6edf3">Spring Boot</text>
+  <rect x="390" y="20.0" width="130" height="28" rx="7" fill="#1c2128" stroke="#30363d" stroke-width="1"/>
+  <circle cx="402" cy="34.0" r="2.2" fill="#6ecfff"/>
+  <text x="411" y="38.0" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#e6edf3">Spring Data JPA</text>
+  <rect x="528" y="20.0" width="90" height="28" rx="7" fill="#1c2128" stroke="#30363d" stroke-width="1"/>
+  <circle cx="540" cy="34.0" r="2.2" fill="#6ecfff"/>
+  <text x="549" y="38.0" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#e6edf3">QueryDSL</text>
+  <rect x="626" y="20.0" width="73" height="28" rx="7" fill="#1c2128" stroke="#30363d" stroke-width="1"/>
+  <circle cx="638" cy="34.0" r="2.2" fill="#6ecfff"/>
+  <text x="647" y="38.0" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#e6edf3">Python</text>
+  <rect x="707" y="20.0" width="80" height="28" rx="7" fill="#1c2128" stroke="#30363d" stroke-width="1"/>
+  <circle cx="719" cy="34.0" r="2.2" fill="#6ecfff"/>
+  <text x="728" y="38.0" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#e6edf3">FastAPI</text>
+  <line x1="22" y1="62" x2="878" y2="62" stroke="#262c36" stroke-width="1"/>
+  <circle cx="30" cy="90.0" r="4" fill="#bc8cff"/>
+  <text x="44" y="94.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#e6edf3">AI Runtime</text>
+  <rect x="196" y="76.0" width="87" height="28" rx="7" fill="#1c2128" stroke="#30363d" stroke-width="1"/>
+  <circle cx="208" cy="90.0" r="2.2" fill="#bc8cff"/>
+  <text x="217" y="94.0" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#e6edf3">Spring AI</text>
+  <rect x="291" y="76.0" width="104" height="28" rx="7" fill="#1c2128" stroke="#30363d" stroke-width="1"/>
+  <circle cx="303" cy="90.0" r="2.2" fill="#bc8cff"/>
+  <text x="312" y="94.0" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#e6edf3">LangChain4j</text>
+  <rect x="403" y="76.0" width="73" height="28" rx="7" fill="#1c2128" stroke="#30363d" stroke-width="1"/>
+  <circle cx="415" cy="90.0" r="2.2" fill="#bc8cff"/>
+  <text x="424" y="94.0" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#e6edf3">OpenAI</text>
+  <rect x="484" y="76.0" width="96" height="28" rx="7" fill="#1c2128" stroke="#30363d" stroke-width="1"/>
+  <circle cx="496" cy="90.0" r="2.2" fill="#bc8cff"/>
+  <text x="505" y="94.0" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#e6edf3">STT / TTS</text>
+  <rect x="588" y="76.0" width="86" height="28" rx="7" fill="#1c2128" stroke="#30363d" stroke-width="1"/>
+  <circle cx="600" cy="90.0" r="2.2" fill="#bc8cff"/>
+  <text x="609" y="94.0" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#e6edf3">Langfuse</text>
+  <line x1="22" y1="118" x2="878" y2="118" stroke="#262c36" stroke-width="1"/>
+  <circle cx="30" cy="146.0" r="4" fill="#3fb950"/>
+  <text x="44" y="150.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#e6edf3">Data &amp; Messaging</text>
+  <rect x="196" y="132.0" width="81" height="28" rx="7" fill="#1c2128" stroke="#30363d" stroke-width="1"/>
+  <circle cx="208" cy="146.0" r="2.2" fill="#3fb950"/>
+  <text x="217" y="150.0" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#e6edf3">MariaDB</text>
+  <rect x="285" y="132.0" width="86" height="28" rx="7" fill="#1c2128" stroke="#30363d" stroke-width="1"/>
+  <circle cx="297" cy="146.0" r="2.2" fill="#3fb950"/>
+  <text x="306" y="150.0" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#e6edf3">MongoDB</text>
+  <rect x="379" y="132.0" width="65" height="28" rx="7" fill="#1c2128" stroke="#30363d" stroke-width="1"/>
+  <circle cx="391" cy="146.0" r="2.2" fill="#3fb950"/>
+  <text x="400" y="150.0" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#e6edf3">Redis</text>
+  <rect x="452" y="132.0" width="66" height="28" rx="7" fill="#1c2128" stroke="#30363d" stroke-width="1"/>
+  <circle cx="464" cy="146.0" r="2.2" fill="#3fb950"/>
+  <text x="473" y="150.0" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#e6edf3">Kafka</text>
+  <line x1="22" y1="174" x2="878" y2="174" stroke="#262c36" stroke-width="1"/>
+  <circle cx="30" cy="202.0" r="4" fill="#e3b341"/>
+  <text x="44" y="206.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#e6edf3">Cloud &amp; Delivery</text>
+  <rect x="196" y="188.0" width="59" height="28" rx="7" fill="#1c2128" stroke="#30363d" stroke-width="1"/>
+  <circle cx="208" cy="202.0" r="2.2" fill="#e3b341"/>
+  <text x="217" y="206.0" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#e6edf3">AWS</text>
+  <rect x="263" y="188.0" width="57" height="28" rx="7" fill="#1c2128" stroke="#30363d" stroke-width="1"/>
+  <circle cx="275" cy="202.0" r="2.2" fill="#e3b341"/>
+  <text x="284" y="206.0" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#e6edf3">EKS</text>
+  <rect x="328" y="188.0" width="78" height="28" rx="7" fill="#1c2128" stroke="#30363d" stroke-width="1"/>
+  <circle cx="340" cy="202.0" r="2.2" fill="#e3b341"/>
+  <text x="349" y="206.0" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#e6edf3">Lambda</text>
+  <rect x="414" y="188.0" width="73" height="28" rx="7" fill="#1c2128" stroke="#30363d" stroke-width="1"/>
+  <circle cx="426" cy="202.0" r="2.2" fill="#e3b341"/>
+  <text x="435" y="206.0" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#e6edf3">Docker</text>
+  <rect x="495" y="188.0" width="98" height="28" rx="7" fill="#1c2128" stroke="#30363d" stroke-width="1"/>
+  <circle cx="507" cy="202.0" r="2.2" fill="#e3b341"/>
+  <text x="516" y="206.0" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#e6edf3">Kubernetes</text>
+  <rect x="601" y="188.0" width="80" height="28" rx="7" fill="#1c2128" stroke="#30363d" stroke-width="1"/>
+  <circle cx="613" cy="202.0" r="2.2" fill="#e3b341"/>
+  <text x="622" y="206.0" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#e6edf3">Argo CD</text>
+  <rect x="689" y="188.0" width="100" height="28" rx="7" fill="#1c2128" stroke="#30363d" stroke-width="1"/>
+  <circle cx="701" cy="202.0" r="2.2" fill="#e3b341"/>
+  <text x="710" y="206.0" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#e6edf3">CloudWatch</text>
+  <line x1="22" y1="230" x2="878" y2="230" stroke="#262c36" stroke-width="1"/>
+  <circle cx="30" cy="258.0" r="4" fill="#f778ba"/>
+  <text x="44" y="262.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#e6edf3">Systems &amp; OSS</text>
+  <rect x="196" y="244.0" width="59" height="28" rx="7" fill="#1c2128" stroke="#30363d" stroke-width="1"/>
+  <circle cx="208" cy="258.0" r="2.2" fill="#f778ba"/>
+  <text x="217" y="262.0" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#e6edf3">Rust</text>
+  <rect x="263" y="244.0" width="132" height="28" rx="7" fill="#1c2128" stroke="#30363d" stroke-width="1"/>
+  <circle cx="275" cy="258.0" r="2.2" fill="#f778ba"/>
+  <text x="284" y="262.0" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#e6edf3">macOS Mach API</text>
+  <rect x="403" y="244.0" width="76" height="28" rx="7" fill="#1c2128" stroke="#30363d" stroke-width="1"/>
+  <circle cx="415" cy="258.0" r="2.2" fill="#f778ba"/>
+  <text x="424" y="262.0" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#e6edf3">Mach-O</text>
+</svg>

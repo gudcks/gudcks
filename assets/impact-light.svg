@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="176" viewBox="0 0 900 176" role="img" aria-labelledby="impact-title-light">
+  <title id="impact-title-light">Selected Impact: 50K messages queue speedup (2h to 1m), ~40/sec Amazon SES delivery rate, 10s to 1s Java Lambda SnapStart</title>
+  <defs>
+    <clipPath id="cardClip-light-0">
+      <rect x="1" y="4" width="288" height="168" rx="14"/>
+    </clipPath>
+    <clipPath id="cardClip-light-1">
+      <rect x="306" y="4" width="288" height="168" rx="14"/>
+    </clipPath>
+    <clipPath id="cardClip-light-2">
+      <rect x="611" y="4" width="288" height="168" rx="14"/>
+    </clipPath>
+  </defs>
+  <g>
+    <g clip-path="url(#cardClip-light-0)">
+      <rect x="1" y="4" width="288" height="168" rx="14" fill="#f6f8fa"/>
+      <rect x="1" y="4" width="288" height="3.5" fill="#0969da"/>
+    </g>
+    <rect x="1" y="4" width="288" height="168" rx="14" fill="none" stroke="#d0d7de" stroke-width="1"/>
+    <rect x="243" y="22" width="28" height="28" rx="8" fill="#ddf4ff"/>
+    <path d="M257 30 L264 33.5 L257 37 L250 33.5 Z M250 36.8 L257 40.3 L264 36.8 M250 40 L257 43.5 L264 40" fill="none" stroke="#0969da" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="23" y="38" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" letter-spacing="0.9" fill="#0969da">QUEUE THROUGHPUT</text>
+    <text x="23" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="34" font-weight="800" letter-spacing="-0.8" fill="#1f2328">50K<tspan dx="6" font-size="16" font-weight="600" letter-spacing="0" fill="#59636e">msgs</tspan></text>
+    <text x="23" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#1f2328">2 hours → 1 minute</text>
+    <text x="23" y="144" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#59636e">Queue preparation speedup</text>
+  </g>
+  <g>
+    <g clip-path="url(#cardClip-light-1)">
+      <rect x="306" y="4" width="288" height="168" rx="14" fill="#f6f8fa"/>
+      <rect x="306" y="4" width="288" height="3.5" fill="#1a7f37"/>
+    </g>
+    <rect x="306" y="4" width="288" height="168" rx="14" fill="none" stroke="#d0d7de" stroke-width="1"/>
+    <rect x="548" y="22" width="28" height="28" rx="8" fill="#dafbe1"/>
+    <path d="M563 28.5 L557 36.5 H562.5 L561 43.5 L567 35.5 H561.5 Z" fill="none" stroke="#1a7f37" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="328" y="38" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" letter-spacing="0.9" fill="#1a7f37">DELIVERY RATE</text>
+    <text x="328" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="34" font-weight="800" letter-spacing="-0.8" fill="#1f2328">~40<tspan dx="6" font-size="16" font-weight="600" letter-spacing="0" fill="#59636e">/ sec</tspan></text>
+    <text x="328" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#1f2328">Amazon SES pipeline</text>
+    <text x="328" y="144" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#59636e">Sustained email delivery throughput</text>
+  </g>
+  <g>
+    <g clip-path="url(#cardClip-light-2)">
+      <rect x="611" y="4" width="288" height="168" rx="14" fill="#f6f8fa"/>
+      <rect x="611" y="4" width="288" height="3.5" fill="#8250df"/>
+    </g>
+    <rect x="611" y="4" width="288" height="168" rx="14" fill="none" stroke="#d0d7de" stroke-width="1"/>
+    <rect x="853" y="22" width="28" height="28" rx="8" fill="#fbefff"/>
+    <circle cx="867" cy="36" r="6.5" fill="none" stroke="#8250df" stroke-width="1.5"/><path d="M867 36 L870.5 32.5" stroke="#8250df" stroke-width="1.6" stroke-linecap="round"/><circle cx="867" cy="36" r="1.2" fill="#8250df"/>
+    <text x="633" y="38" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" letter-spacing="0.9" fill="#8250df">COLD START</text>
+    <text x="633" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="34" font-weight="800" letter-spacing="-0.8" fill="#1f2328">10s → 1s</text>
+    <text x="633" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#1f2328">Java Lambda SnapStart</text>
+    <text x="633" y="144" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#59636e">Serverless JVM startup optimization</text>
+  </g>
+</svg>

@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260" role="img" aria-labelledby="hero-title-dark">
+  <title id="hero-title-dark">Chan / yuhyeongchan — Backend &amp; AI Systems Engineer (@gudcks)</title>
+  <defs>
+    <linearGradient id="heroBg-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="55%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#101722"/>
+    </linearGradient>
+    <radialGradient id="glowA-dark" cx="85%" cy="15%" r="55%">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#58a6ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB-dark" cx="15%" cy="90%" r="48%">
+      <stop offset="0%" stop-color="#bc8cff" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#bc8cff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="railGrad-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6ecfff" stop-opacity="0.1"/>
+      <stop offset="50%" stop-color="#6ecfff" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#bc8cff" stop-opacity="0.9"/>
+    </linearGradient>
+    <pattern id="dotGrid-dark" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="1" fill="#30363d" opacity="0.32"/>
+    </pattern>
+    <clipPath id="heroClip-dark">
+      <rect x="1" y="1" width="898" height="258" rx="16"/>
+    </clipPath>
+    <clipPath id="railClip-dark">
+      <rect x="600" y="206" width="246" height="3" rx="1.5"/>
+    </clipPath>
+  </defs>
+  <style>
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.45; transform: scale(0.85); }
+    }
+    @keyframes pulseRing {
+      0%, 100% { opacity: 0.35; transform: scale(1); }
+      50% { opacity: 0.08; transform: scale(1.65); }
+    }
+    @keyframes sweepRail {
+      0% { transform: translateX(-110px); }
+      100% { transform: translateX(250px); }
+    }
+    .status-dot {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: pulseDot 2.8s ease-in-out infinite;
+    }
+    .status-ring {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: pulseRing 2.8s ease-in-out infinite;
+    }
+    .rail-sweep {
+      animation: sweepRail 3.6s ease-in-out infinite;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+    }
+  </style>
+
+  <g clip-path="url(#heroClip-dark)">
+    <rect x="1" y="1" width="898" height="258" rx="16" fill="url(#heroBg-dark)"/>
+    <rect x="1" y="1" width="898" height="258" fill="url(#dotGrid-dark)"/>
+    <rect x="1" y="1" width="898" height="258" fill="url(#glowA-dark)"/>
+    <rect x="1" y="1" width="898" height="258" fill="url(#glowB-dark)"/>
+  </g>
+  <rect x="1" y="1" width="898" height="258" rx="16" fill="none" stroke="#30363d" stroke-width="1"/>
+
+  <!-- Left Column: Identity & Mission -->
+  <g>
+    <circle class="status-ring" cx="46" cy="48" r="5" fill="#3fb950"/>
+    <circle class="status-dot" cx="46" cy="48" r="3.5" fill="#3fb950"/>
+    <text x="58" y="51.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" letter-spacing="1.1" fill="#8b949e">BACKEND &amp; AI SYSTEMS ENGINEER · @GUDCKS</text>
+
+    <text x="40" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="34" font-weight="800" letter-spacing="-0.6" fill="#e6edf3">Chan<tspan dx="10" font-size="22" font-weight="400" letter-spacing="0" fill="#8b949e">/</tspan><tspan dx="10" font-size="22" font-weight="500" letter-spacing="0" fill="#8b949e">yuhyeongchan</tspan></text>
+
+    <text x="40" y="125" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#58a6ff">Java / Spring · AI Runtime · Cloud &amp; Distributed Systems</text>
+
+    <text x="40" y="156" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#8b949e">Building reliable backend services and practical tools —</text>
+    <text x="40" y="177" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#8b949e">from durable AI evaluation pipelines to native macOS utilities.</text>
+
+    <g class="domain-pill">
+      <rect x="40" y="202" width="125" height="28" rx="14" fill="#13233a" stroke="#264f78" stroke-width="1"/>
+      <text x="102.5" y="220" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#6ecfff">Java 21 · Spring</text>
+    </g>
+    <g class="domain-pill">
+      <rect x="175" y="202" width="98" height="28" rx="14" fill="#25193d" stroke="#523788" stroke-width="1"/>
+      <text x="224.0" y="220" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#bc8cff">AI Pipelines</text>
+    </g>
+    <g class="domain-pill">
+      <rect x="283" y="202" width="142" height="28" rx="14" fill="#31250c" stroke="#6e5013" stroke-width="1"/>
+      <text x="354.0" y="220" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#e3b341">AWS · K8s · Kafka</text>
+    </g>
+    <g class="domain-pill">
+      <rect x="435" y="202" width="110" height="28" rx="14" fill="#0f2e18" stroke="#236b32" stroke-width="1"/>
+      <text x="490.0" y="220" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#3fb950">Rust · macOS</text>
+    </g>
+  </g>
+
+  <!-- Right Column: Profile Telemetry Card -->
+  <g>
+    <rect x="582" y="34" width="282" height="192" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <path d="M582 46 a12 12 0 0 1 12 -12 h258 a12 12 0 0 1 12 12 v18 h-282 z" fill="#1c2128"/>
+    <line x1="582" y1="64" x2="864" y2="64" stroke="#30363d" stroke-width="1"/>
+
+    <circle cx="600" cy="49" r="3.5" fill="#30363d"/>
+    <circle cx="612" cy="49" r="3.5" fill="#30363d"/>
+    <circle cx="624" cy="49" r="3.5" fill="#30363d"/>
+    <text x="846" y="52.5" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="500" fill="#8b949e">profile.runtime</text>
+
+    <text x="600" y="86" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="600" letter-spacing="0.7" fill="#8b949e">FOCUS</text>
+    <text x="846" y="86" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#e6edf3">AI Evaluation · Backend</text>
+    <line x1="600" y1="101" x2="846" y2="101" stroke="#262c36" stroke-width="1"/>
+    <text x="600" y="118" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="600" letter-spacing="0.7" fill="#8b949e">UPSTREAM</text>
+    <text x="846" y="118" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#3fb950">12 Merged PRs · 10 Repos</text>
+    <line x1="600" y1="133" x2="846" y2="133" stroke="#262c36" stroke-width="1"/>
+    <text x="600" y="150" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="600" letter-spacing="0.7" fill="#8b949e">STACK</text>
+    <text x="846" y="150" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#e6edf3">Java · Python · Rust</text>
+    <line x1="600" y1="165" x2="846" y2="165" stroke="#262c36" stroke-width="1"/>
+    <text x="600" y="182" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="600" letter-spacing="0.7" fill="#8b949e">LOCATION</text>
+    <text x="846" y="182" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#e6edf3">Seoul, KR (UTC+9)</text>
+
+    <rect x="600" y="206" width="246" height="3" rx="1.5" fill="#21262d"/>
+    <g clip-path="url(#railClip-dark)">
+      <rect class="rail-sweep" x="600" y="206" width="110" height="3" rx="1.5" fill="url(#railGrad-dark)"/>
+    </g>
+  </g>
+</svg>

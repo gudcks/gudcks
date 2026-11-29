@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="280" viewBox="0 0 900 280" role="img" aria-labelledby="pipeline-light-title">
+  <title id="pipeline-light-title">AI Evaluation Pipeline: 01 Request to 02 Durable Queue to 03 AI Runtime to 04 Result</title>
+  <defs>
+        <clipPath id="pipeOuterClip"><rect x="1" y="1" width="898" height="278" rx="14"/></clipPath>
+    <clipPath id="stageClip-0"><rect x="55" y="104" width="178" height="104" rx="10"/></clipPath>
+    <clipPath id="stageClip-1"><rect x="259" y="104" width="178" height="104" rx="10"/></clipPath>
+    <clipPath id="stageClip-2"><rect x="463" y="104" width="178" height="104" rx="10"/></clipPath>
+    <clipPath id="stageClip-3"><rect x="667" y="104" width="178" height="104" rx="10"/></clipPath>
+    <pattern id="pipeGridLight" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="1" fill="#d0d7de" opacity="0.42"/>
+    </pattern>
+  </defs>
+  <style>
+    @keyframes flowDot {
+      0%, 10% { opacity: 0; transform: translateX(0px); }
+      35% { opacity: 1; }
+      80% { opacity: 1; transform: translateX(15px); }
+      100% { opacity: 0; transform: translateX(15px); }
+    }
+    @keyframes pipePulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.4; }
+    }
+    .pipe-dot {
+      animation: pipePulse 2.6s ease-in-out infinite;
+    }
+    .flow-dot-0 {
+      animation: flowDot 2.8s ease-in-out 0s infinite;
+    }
+    .flow-dot-1 {
+      animation: flowDot 2.8s ease-in-out 0.6s infinite;
+    }
+    .flow-dot-2 {
+      animation: flowDot 2.8s ease-in-out 1.2s infinite;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+    }
+  </style>
+
+  <g clip-path="url(#pipeOuterClip)">
+    <rect x="1" y="1" width="898" height="278" rx="14" fill="#ffffff"/>
+    <rect x="1" y="1" width="898" height="278" fill="url(#pipeGridLight)"/>
+  </g>
+  <rect x="1" y="1" width="898" height="278" rx="14" fill="none" stroke="#d0d7de" stroke-width="1"/>
+
+  <!-- Header -->
+  <circle class="pipe-dot" cx="40" cy="34" r="3.5" fill="#0969da"/>
+  <text x="51" y="37.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" letter-spacing="1.1" fill="#0969da">AI EVALUATION PIPELINE</text>
+  <text x="36" y="65" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="19" font-weight="700" letter-spacing="-0.3" fill="#1f2328">From submitted response to a reliable result</text>
+
+  <!-- Inner Stage Canvas -->
+  <rect x="32" y="84" width="836" height="144" rx="12" fill="#f6f8fa" stroke="#e1e4e8" stroke-width="1"/>
+
+  <g>
+    <line x1="236" y1="156.0" x2="251" y2="156.0" stroke="#d0d7de" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M249 152.5 L255 156.0 L249 159.5" fill="none" stroke="#59636e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle class="flow-dot flow-dot-0" cx="238" cy="156.0" r="3" fill="#9a6700"/>
+  </g>
+  <g>
+    <line x1="440" y1="156.0" x2="455" y2="156.0" stroke="#d0d7de" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M453 152.5 L459 156.0 L453 159.5" fill="none" stroke="#59636e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle class="flow-dot flow-dot-1" cx="442" cy="156.0" r="3" fill="#8250df"/>
+  </g>
+  <g>
+    <line x1="644" y1="156.0" x2="659" y2="156.0" stroke="#d0d7de" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M657 152.5 L663 156.0 L657 159.5" fill="none" stroke="#59636e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle class="flow-dot flow-dot-2" cx="646" cy="156.0" r="3" fill="#1a7f37"/>
+  </g>
+  <g class="stage-card stage-0">
+    <g clip-path="url(#stageClip-0)">
+      <rect x="55" y="104" width="178" height="104" rx="10" fill="#ffffff"/>
+      <rect x="55" y="104" width="178" height="3" fill="#0969da"/>
+    </g>
+    <rect x="55" y="104" width="178" height="104" rx="10" fill="none" stroke="#80ccff" stroke-width="1.2"/>
+    <rect x="71" y="121" width="28" height="20" rx="6" fill="#ddf4ff" stroke="#80ccff" stroke-width="0.8"/>
+    <text x="85" y="134.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" fill="#0969da">01</text>
+    <text x="71" y="164" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" letter-spacing="0.5" fill="#1f2328">REQUEST</text>
+    <text x="71" y="186" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#59636e">Interview submitted</text>
+  </g>
+  <g class="stage-card stage-1">
+    <g clip-path="url(#stageClip-1)">
+      <rect x="259" y="104" width="178" height="104" rx="10" fill="#ffffff"/>
+      <rect x="259" y="104" width="178" height="3" fill="#9a6700"/>
+    </g>
+    <rect x="259" y="104" width="178" height="104" rx="10" fill="none" stroke="#eac54f" stroke-width="1.2"/>
+    <rect x="275" y="121" width="28" height="20" rx="6" fill="#fff8c5" stroke="#eac54f" stroke-width="0.8"/>
+    <text x="289" y="134.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" fill="#9a6700">02</text>
+    <text x="275" y="164" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" letter-spacing="0.5" fill="#1f2328">DURABLE QUEUE</text>
+    <text x="275" y="186" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#59636e">Retryable job</text>
+  </g>
+  <g class="stage-card stage-2">
+    <g clip-path="url(#stageClip-2)">
+      <rect x="463" y="104" width="178" height="104" rx="10" fill="#ffffff"/>
+      <rect x="463" y="104" width="178" height="3" fill="#8250df"/>
+    </g>
+    <rect x="463" y="104" width="178" height="104" rx="10" fill="none" stroke="#c297ff" stroke-width="1.2"/>
+    <rect x="479" y="121" width="28" height="20" rx="6" fill="#fbefff" stroke="#c297ff" stroke-width="0.8"/>
+    <text x="493" y="134.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" fill="#8250df">03</text>
+    <text x="479" y="164" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" letter-spacing="0.5" fill="#1f2328">AI RUNTIME</text>
+    <text x="479" y="186" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#59636e">Evaluate response</text>
+  </g>
+  <g class="stage-card stage-3">
+    <g clip-path="url(#stageClip-3)">
+      <rect x="667" y="104" width="178" height="104" rx="10" fill="#ffffff"/>
+      <rect x="667" y="104" width="178" height="3" fill="#1a7f37"/>
+    </g>
+    <rect x="667" y="104" width="178" height="104" rx="10" fill="none" stroke="#82e596" stroke-width="1.2"/>
+    <rect x="683" y="121" width="28" height="20" rx="6" fill="#dafbe1" stroke="#82e596" stroke-width="0.8"/>
+    <text x="697" y="134.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" fill="#1a7f37">04</text>
+    <text x="683" y="164" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" letter-spacing="0.5" fill="#1f2328">RESULT</text>
+    <text x="683" y="186" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#59636e">Score delivered</text>
+  </g>
+
+  <!-- Footer -->
+  <text x="36" y="256" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" letter-spacing="1.2" fill="#59636e">PERSIST · PROCESS · RECOVER</text>
+  <circle cx="820" cy="252.5" r="3" fill="#0969da"/>
+  <circle cx="834" cy="252.5" r="3" fill="#9a6700"/>
+  <circle cx="848" cy="252.5" r="3" fill="#8250df"/>
+  <circle cx="862" cy="252.5" r="3" fill="#1a7f37"/>
+</svg>
